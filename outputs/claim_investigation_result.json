@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policy_number": "POL-2026-00789",
+    "policyholder_name": "Rohan Kumar",
+    "effective_dates": "01-Jan-2026 to 31-Dec-2026",
+    "incident_date": "14-Aug-2026",
+    "incident_time": "22:10",
+    "incident_location": "Bengaluru, Karnataka",
+    "incident_description": "The reported accident appears staged and requires verification.",
+    "claimant": "Rohan Kumar",
+    "third_parties": "None",
+    "contact_details": "9000000003",
+    "asset_type": "Vehicle",
+    "asset_id": "KA05EF9012",
+    "estimated_damage": 8000.0,
+    "claim_type": "Vehicle Damage",
+    "attachments": "Photos, police report",
+    "initial_estimate": 7500.0
+  },
+  "missingFields": [],
+  "recommendedRoute": "Investigation Flag",
+  "reasoning": "The incident description contains a potential investigation keyword."
+}

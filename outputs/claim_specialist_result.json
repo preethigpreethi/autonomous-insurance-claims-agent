@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policy_number": "POL-2026-00999",
+    "policyholder_name": "Nisha Patel",
+    "effective_dates": "01-Jan-2026 to 31-Dec-2026",
+    "incident_date": "15-Aug-2026",
+    "incident_time": "18:20",
+    "incident_location": "Bengaluru, Karnataka",
+    "incident_description": "Vehicle collision resulting in bodily injury.",
+    "claimant": "Nisha Patel",
+    "third_parties": "Rahul Patel",
+    "contact_details": "9000000004",
+    "asset_type": "Vehicle",
+    "asset_id": "KA03GH3456",
+    "estimated_damage": 42000.0,
+    "claim_type": "Injury",
+    "attachments": "Medical report, accident photos",
+    "initial_estimate": 40000.0
+  },
+  "missingFields": [],
+  "recommendedRoute": "Specialist Queue",
+  "reasoning": "The claim type is injury."
+}

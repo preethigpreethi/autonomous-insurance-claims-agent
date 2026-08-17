@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policy_number": "POL-2026-00123",
+    "policyholder_name": "Aarav Sharma",
+    "effective_dates": "01-Jan-2026 to 31-Dec-2026",
+    "incident_date": "12-Aug-2026",
+    "incident_time": "14:30",
+    "incident_location": "Bengaluru, Karnataka",
+    "incident_description": "Rear-end collision at a traffic signal.",
+    "claimant": "Aarav Sharma",
+    "third_parties": "None",
+    "contact_details": "9000000001",
+    "asset_type": "Vehicle",
+    "asset_id": "KA01AB1234",
+    "estimated_damage": 12000.0,
+    "claim_type": "Vehicle Damage",
+    "attachments": "Accident photos, repair estimate",
+    "initial_estimate": 11500.0
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "Estimated damage is below 25,000."
+}

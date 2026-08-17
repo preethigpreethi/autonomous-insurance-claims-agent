@@ -1,0 +1,25 @@
+{
+  "extractedFields": {
+    "policy_number": "POL-2026-00456",
+    "policyholder_name": "Meera Rao",
+    "effective_dates": "01-Jan-2026 to 31-Dec-2026",
+    "incident_date": "13-Aug-2026",
+    "incident_time": "10:15",
+    "incident_location": "Mysuru, Karnataka",
+    "incident_description": "Vehicle hit a parked object while reversing.",
+    "claimant": "Meera Rao",
+    "third_parties": "None",
+    "contact_details": "9000000002",
+    "asset_type": "Vehicle",
+    "asset_id": "KA09CD5678",
+    "estimated_damage": 18000.0,
+    "claim_type": "Vehicle Damage",
+    "attachments": "Accident photos",
+    "initial_estimate": null
+  },
+  "missingFields": [
+    "initial_estimate"
+  ],
+  "recommendedRoute": "Manual review",
+  "reasoning": "One or more mandatory fields are missing: initial_estimate."
+}
